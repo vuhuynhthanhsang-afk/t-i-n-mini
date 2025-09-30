@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Từ điển mini</title>
+  <style>
+    body {
+      font-family: "Comic Sans MS", Arial, sans-serif;
+      background: #fefaf6;
+      padding: 40px;
+      text-align: center;
+    }
+    h1 {
+      color: #ff6f61;
+      margin-bottom: 30px;
+      font-size: 36px;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .word-card {
+      position: relative;
+      background: #fff8dc;
+      border: 3px solid #ffd966;
+      border-radius: 20px;
+      padding: 20px 30px;
+      width: 200px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+      color: #2a6bb7;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    .word-card:hover {
+      transform: scale(1.05);
+      background: #fff3b0;
+    }
+    /* Tooltip (bóng nói) */
+    .tooltip {
+      visibility: hidden;
+      opacity: 0;
+      background: #fff;
+      color: #333;
+      text-align: left;
+      border-radius: 12px;
+      padding: 12px;
+      position: absolute;
+      z-index: 1;
+      bottom: 110%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 250px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      font-size: 18px;
+      line-height: 1.4;
+      transition: opacity 0.3s ease;
+    }
+    .word-card:hover .tooltip {
+      visibility: visible;
+      opacity: 1;
+    }
+    /* Mũi tên bóng nói */
+    .tooltip::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      margin-left: -10px;
+      border-width: 10px;
+      border-style: solid;
+      border-color: #fff transparent transparent transparent;
+    }
+  </style>
+</head>
+<body>
+  <h1>Từ điển mini</h1>
+  <div class="container">
+    <div class="word-card">nô đùa
+      <div class="tooltip">(động từ): Vui chơi một cách hồn nhiên, vô tư, thường là của trẻ em.</div>
+    </div>
+    <div class="word-card">thơ ngây
+      <div class="tooltip">(tính từ): Trong trắng, chưa từng trải, hồn nhiên và ngây thơ.</div>
+    </div>
+    <div class="word-card">quan sát
+      <div class="tooltip">(động từ): Theo dõi, xem xét sự vật, hiện tượng bằng mắt (hoặc giác quan) để nhận biết.</div>
+    </div>
+    <div class="word-card">hồn nhiên
+      <div class="tooltip">(tính từ): Tự nhiên, vô tư, không gượng ép, không giả tạo.</div>
+    </div>
+    <div class="word-card">tinh nghịch
+      <div class="tooltip">(tính từ): Hay đùa vui, trêu chọc một cách láu lỉnh, đáng yêu.</div>
+    </div>
+    <div class="word-card">trong sáng
+      <div class="tooltip">(tính từ): (nghĩa bóng) Ngay thẳng, không xấu xa; (nghĩa đen) Rõ ràng, sáng sủa, thuần khiết.</div>
+    </div>
+    <div class="word-card">ngoan ngoãn
+      <div class="tooltip">(tính từ): Dễ bảo, biết nghe lời, lễ phép.</div>
+    </div>
+    <div class="word-card">khám phá
+      <div class="tooltip">(động từ): Tìm ra cái mới, cái chưa biết.</div>
+    </div>
+    <div class="word-card">tìm tòi
+      <div class="tooltip">(động từ): Chăm chú, chủ động suy nghĩ hoặc hành động để phát hiện điều mới.</div>
+    </div>
+    <div class="word-card">sáng tạo
+      <div class="tooltip">(động từ): Làm ra cái mới, có giá trị.<br>(tính từ): Có khả năng nghĩ ra cách làm mới, độc đáo; thường chỉ tính nết, năng lực đặc biệt của trẻ em.</div>
+    </div>
+  </div>
+</body>
+</html>
